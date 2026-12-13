@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Labyrinth — The Lantern Keeper's Escape</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #0b1020; color: #f4ecd8; font-family: Georgia, 'Times New Roman', serif;
+         display: flex; align-items: center; justify-content: center; min-height: 100vh; overflow: hidden; }
+  #stage { position: relative; width: 1280px; height: 800px; flex: none; }
+  canvas { display: block; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.65); }
+  #hud-buttons { position: absolute; right: 26px; bottom: 22px; display: flex; gap: 8px; }
+  #hud-buttons button { background: #1d2a4a; color: #ffe9b0; border: 1px solid #c9a44c; border-radius: 8px;
+    padding: 8px 14px; font: 600 14px Georgia, serif; cursor: pointer; }
+  #hud-buttons button:hover { background: #2a3c66; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="800"></canvas>
+  <div id="hud-buttons">
+    <button id="btn-restart" type="button">Restart level</button>
+    <button id="btn-pause" type="button">Pause</button>
+    <button id="btn-sound" type="button">Sound: on</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
